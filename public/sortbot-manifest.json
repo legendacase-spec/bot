@@ -1,0 +1,115 @@
+{
+  "archiveName": "sortbot-mod.zip",
+  "archiveBytes": 31398,
+  "fileCount": 26,
+  "minecraftVersion": "1.16.5",
+  "yarnMappings": "1.16.5+build.10",
+  "fabricApi": "0.42.0+1.16",
+  "loaderVersion": "0.14.25",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1408
+    },
+    {
+      "path": "build.gradle",
+      "bytes": 1009
+    },
+    {
+      "path": "build_jar.py",
+      "bytes": 6989
+    },
+    {
+      "path": "gradle.properties",
+      "bytes": 227
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 202
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 200
+    },
+    {
+      "path": "src/main/java/com/sortbot/SortBotEntities.java",
+      "bytes": 1058
+    },
+    {
+      "path": "src/main/java/com/sortbot/SortBotMod.java",
+      "bytes": 457
+    },
+    {
+      "path": "src/main/java/com/sortbot/client/SortBotClientMod.java",
+      "bytes": 599
+    },
+    {
+      "path": "src/main/java/com/sortbot/client/SortBotEntityModel.java",
+      "bytes": 2406
+    },
+    {
+      "path": "src/main/java/com/sortbot/client/SortBotEntityRenderer.java",
+      "bytes": 780
+    },
+    {
+      "path": "src/main/java/com/sortbot/command/SortBotCommandHandler.java",
+      "bytes": 15657
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/SortBotEntity.java",
+      "bytes": 12647
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/ai/BringItemsFromHomeGoal.java",
+      "bytes": 5760
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/ai/CollectItemsGoal.java",
+      "bytes": 4394
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/ai/DepositAndSortGoal.java",
+      "bytes": 9278
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/ai/FollowOwnerGoal.java",
+      "bytes": 2403
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/ai/ProtectOwnerMeleeGoal.java",
+      "bytes": 3333
+    },
+    {
+      "path": "src/main/java/com/sortbot/entity/ai/StuckTracker.java",
+      "bytes": 2226
+    },
+    {
+      "path": "src/main/java/com/sortbot/mixin/ServerPlayNetworkHandlerMixin.java",
+      "bytes": 1389
+    },
+    {
+      "path": "src/main/java/com/sortbot/state/ChestCategory.java",
+      "bytes": 908
+    },
+    {
+      "path": "src/main/java/com/sortbot/state/ChestCategoryState.java",
+      "bytes": 10271
+    },
+    {
+      "path": "src/main/java/com/sortbot/util/SortBotItemHelper.java",
+      "bytes": 10713
+    },
+    {
+      "path": "src/main/resources/assets/sortbot/lang/en_us.json",
+      "bytes": 97
+    },
+    {
+      "path": "src/main/resources/fabric.mod.json",
+      "bytes": 550
+    },
+    {
+      "path": "src/main/resources/sortbot.mixins.json",
+      "bytes": 231
+    }
+  ]
+}

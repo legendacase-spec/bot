@@ -1,0 +1,6 @@
+{
+  "name": "SortBot Mod Bundle",
+  "description": "Downloadable Minecraft 1.16.5 Fabric SortBot mod source archive with a Python JAR compiler script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

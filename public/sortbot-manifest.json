@@ -1,6 +1,6 @@
 {
   "archiveName": "sortbot-mod.zip",
-  "archiveBytes": 31398,
+  "archiveBytes": 32294,
   "fileCount": 26,
   "minecraftVersion": "1.16.5",
   "yarnMappings": "1.16.5+build.10",
@@ -17,7 +17,7 @@
     },
     {
       "path": "build_jar.py",
-      "bytes": 6989
+      "bytes": 9964
     },
     {
       "path": "gradle.properties",

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sortbot",
+  "version": "${version}",
+  "name": "SortBot",
+  "description": "An owner-bound autonomous inventory sorting and item delivery companion bot.",
+  "authors": ["SortBot Author"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sortbot.SortBotMod"],
+    "client": ["com.sortbot.client.SortBotClientMod"]
+  },
+  "mixins": [
+    "sortbot.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": ">=0.42.0",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  }
+}

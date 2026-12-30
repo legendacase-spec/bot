@@ -144,7 +144,7 @@ export default function App() {
               Yarn Mappings
             </div>
             <div className="mt-1 font-mono text-sm text-white">
-              {manifest?.yarnMappings ?? '1.16.5+build.10'}
+              {manifest?.yarnMappings ?? '1.16.5+build.6'}
             </div>
           </div>
           <div className="rounded-lg border border-white/10 bg-white/[0.03] px-4 py-3">

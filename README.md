@@ -1,6 +1,6 @@
 # SortBot (Minecraft 1.16.5 Fabric Mod)
 
-An owner-bound autonomous inventory sorting and item delivery companion bot using Yarn mappings (`1.16.5+build.10`) and Fabric API (`0.42.0+1.16`).
+An owner-bound autonomous inventory sorting and item delivery companion bot using Yarn mappings (`1.16.5+build.6`) and Fabric API (`0.42.0+1.16`).
 
 ## Build the JAR with Python
 

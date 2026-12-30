@@ -26,7 +26,7 @@ import zipfile
 from pathlib import Path
 from typing import Optional
 
-DEFAULT_GRADLE_VERSION = "7.3.3"
+DEFAULT_GRADLE_VERSION = "7.4.2"
 PROJECT_DIR = Path(__file__).resolve().parent
 LOCAL_GRADLE_DIR = PROJECT_DIR / ".gradle-local"
 BUILD_LIBS_DIR = PROJECT_DIR / "build" / "libs"

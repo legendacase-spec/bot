@@ -26,7 +26,7 @@ import zipfile
 from pathlib import Path
 from typing import Optional
 
-DEFAULT_GRADLE_VERSION = "7.4.2"
+DEFAULT_GRADLE_VERSION = "8.6"
 PROJECT_DIR = Path(__file__).resolve().parent
 LOCAL_GRADLE_DIR = PROJECT_DIR / ".gradle-local"
 BUILD_LIBS_DIR = PROJECT_DIR / "build" / "libs"
@@ -208,9 +208,9 @@ def resolve_gradle_command(gradle_version: str) -> Path:
             check=False,
         )
         match = re.search(r"Gradle\s+(\d+)\.", proc.stdout or "")
-        if match and int(match.group(1)) == 7:
+        if match and int(match.group(1)) == 8:
             return Path(system_gradle)
-        print("[INFO] System Gradle is not 7.x; downloading local Gradle 7.3.3 for Fabric Loom 0.10.")
+        print("[INFO] System Gradle is not 8.x; downloading local Gradle 8.6 for Fabric Loom 1.5.")
 
     return download_gradle(gradle_version)
 

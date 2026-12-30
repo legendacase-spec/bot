@@ -107,7 +107,7 @@ export default function App() {
               <code className="rounded bg-white/8 px-1.5 py-0.5 font-mono text-xs text-emerald-300">
                 build_jar.py
               </code>{' '}
-              to download Gradle 7.4.2 if needed and compile{' '}
+              to download Gradle 8.6 if needed and compile{' '}
               <code className="rounded bg-white/8 px-1.5 py-0.5 font-mono text-xs text-white">
                 sortbot-1.0.0.jar
               </code>

@@ -13,11 +13,11 @@
     },
     {
       "path": "build.gradle",
-      "bytes": 1009
+      "bytes": 1008
     },
     {
       "path": "build_jar.py",
-      "bytes": 9964
+      "bytes": 9959
     },
     {
       "path": "gradle.properties",
@@ -25,7 +25,7 @@
     },
     {
       "path": "gradle/wrapper/gradle-wrapper.properties",
-      "bytes": 202
+      "bytes": 200
     },
     {
       "path": "settings.gradle",
